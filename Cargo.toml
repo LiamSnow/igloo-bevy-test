@@ -1,8 +1,11 @@
-[package]
-name = "igloo-bevy-test"
-version = "0.1.0"
+[workspace.package]
 edition = "2024"
+license = "GNU GPLv3"
+repository = "https://github.com/liamsnow/igloo-bevy-test"
+rust-version = "1.93.1"
 
-[dependencies]
-bevy = { version = "0.18.1", default-features = false, features = ["bevy_color", "bevy_log", "serialize", "std"] }
-tokio = { version = "1.50.0", features = ["full"] }
+[workspace.dependencies]
+
+[workspace]
+members = ["crates/igloo-esphome","crates/example"]
+resolver = "3"
