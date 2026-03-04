@@ -1,1 +1,2 @@
-# igloo-bevy-test
+# POC Igloo using Bevy
+A smart home in Bevy!
